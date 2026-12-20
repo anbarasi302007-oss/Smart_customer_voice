@@ -1,0 +1,639 @@
+{
+  "data_source": "/home/claude/smart-customer-voice/data/raw/sample_feedback.csv",
+  "rows_used": 5992,
+  "cleaning_report": {
+    "rows_in": 6000,
+    "missing_text_removed": 0,
+    "duplicates_removed": 8,
+    "empty_after_cleaning_removed": 0,
+    "rows_out": 5992,
+    "missing_dates": 0,
+    "missing_ratings": 0,
+    "has_dates": true,
+    "has_products": true
+  },
+  "is_synthetic": true,
+  "sentiment": {
+    "task": "Sentiment",
+    "labels": [
+      "Negative",
+      "Neutral",
+      "Positive"
+    ],
+    "train_size": 4793,
+    "test_size": 1199,
+    "results": [
+      {
+        "accuracy": 0.9833194328607172,
+        "precision_macro": 0.9744468029648199,
+        "recall_macro": 0.9704888456335447,
+        "f1_macro": 0.9724108214763012,
+        "confusion_matrix": [
+          [
+            290,
+            2,
+            0
+          ],
+          [
+            5,
+            151,
+            7
+          ],
+          [
+            0,
+            6,
+            738
+          ]
+        ],
+        "model": "Logistic Regression",
+        "cv_f1_macro": 0.9697688390758566,
+        "seconds": 0.5
+      },
+      {
+        "accuracy": 0.9833194328607172,
+        "precision_macro": 0.9744468029648199,
+        "recall_macro": 0.9704888456335447,
+        "f1_macro": 0.9724108214763012,
+        "confusion_matrix": [
+          [
+            290,
+            2,
+            0
+          ],
+          [
+            5,
+            151,
+            7
+          ],
+          [
+            0,
+            6,
+            738
+          ]
+        ],
+        "model": "Naive Bayes",
+        "cv_f1_macro": 0.9687670798211095,
+        "seconds": 0.3
+      },
+      {
+        "accuracy": 0.9833194328607172,
+        "precision_macro": 0.9744468029648199,
+        "recall_macro": 0.9704888456335447,
+        "f1_macro": 0.9724108214763012,
+        "confusion_matrix": [
+          [
+            290,
+            2,
+            0
+          ],
+          [
+            5,
+            151,
+            7
+          ],
+          [
+            0,
+            6,
+            738
+          ]
+        ],
+        "model": "Linear SVM",
+        "cv_f1_macro": 0.9697688390758566,
+        "seconds": 0.4
+      },
+      {
+        "accuracy": 0.9716430358632193,
+        "precision_macro": 0.9487392427214288,
+        "recall_macro": 0.962829396524692,
+        "f1_macro": 0.9554995688881944,
+        "confusion_matrix": [
+          [
+            288,
+            4,
+            0
+          ],
+          [
+            5,
+            151,
+            7
+          ],
+          [
+            0,
+            18,
+            726
+          ]
+        ],
+        "model": "Random Forest",
+        "cv_f1_macro": 0.9414918599937235,
+        "seconds": 9.1
+      }
+    ],
+    "best_model": "Logistic Regression",
+    "best_params": {
+      "clf__C": "0.5"
+    },
+    "final_test_metrics": {
+      "accuracy": 0.9833194328607172,
+      "precision_macro": 0.9744468029648199,
+      "recall_macro": 0.9704888456335447,
+      "f1_macro": 0.9724108214763012,
+      "confusion_matrix": [
+        [
+          290,
+          2,
+          0
+        ],
+        [
+          5,
+          151,
+          7
+        ],
+        [
+          0,
+          6,
+          738
+        ]
+      ]
+    },
+    "why": "TF-IDF creates thousands of sparse features, and a linear model can weight each word directly. It is fast, hard to overfit, and its word weights are easy to explain to business users."
+  },
+  "complaint": {
+    "task": "Complaint Category",
+    "labels": [
+      "Product Quality",
+      "Customer Service",
+      "Delivery Issues",
+      "Pricing Problems",
+      "Payment Issues",
+      "Technical Problems",
+      "User Experience",
+      "Other"
+    ],
+    "train_size": 1168,
+    "test_size": 292,
+    "results": [
+      {
+        "accuracy": 0.9965753424657534,
+        "precision_macro": 0.9916666666666667,
+        "recall_macro": 0.9910714285714286,
+        "f1_macro": 0.9910600255427842,
+        "confusion_matrix": [
+          [
+            68,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            42,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            57,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            56,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            13,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            25,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            16,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            14
+          ]
+        ],
+        "model": "Logistic Regression",
+        "cv_f1_macro": 0.9860768407834742,
+        "seconds": 0.2
+      },
+      {
+        "accuracy": 0.9897260273972602,
+        "precision_macro": 0.9871046619547369,
+        "recall_macro": 0.9771428571428571,
+        "f1_macro": 0.9818914132527725,
+        "confusion_matrix": [
+          [
+            68,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            42,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            57,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            56,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            13,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            24,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            16,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            13
+          ]
+        ],
+        "model": "Naive Bayes",
+        "cv_f1_macro": 0.9535774495652903,
+        "seconds": 0.1
+      },
+      {
+        "accuracy": 0.9965753424657534,
+        "precision_macro": 0.9916666666666667,
+        "recall_macro": 0.9910714285714286,
+        "f1_macro": 0.9910600255427842,
+        "confusion_matrix": [
+          [
+            68,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            42,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            57,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            56,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            13,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            25,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            16,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            14
+          ]
+        ],
+        "model": "Linear SVM",
+        "cv_f1_macro": 0.9860768407834742,
+        "seconds": 0.1
+      },
+      {
+        "accuracy": 0.9965753424657534,
+        "precision_macro": 0.9916666666666667,
+        "recall_macro": 0.9910714285714286,
+        "f1_macro": 0.9910600255427842,
+        "confusion_matrix": [
+          [
+            68,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            42,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            57,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            56,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            13,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            25,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            16,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            14
+          ]
+        ],
+        "model": "Random Forest",
+        "cv_f1_macro": 0.9893908875138271,
+        "seconds": 1.5
+      }
+    ],
+    "best_model": "Random Forest",
+    "best_params": {
+      "clf__max_depth": "None"
+    },
+    "final_test_metrics": {
+      "accuracy": 0.9965753424657534,
+      "precision_macro": 0.9916666666666667,
+      "recall_macro": 0.9910714285714286,
+      "f1_macro": 0.9910600255427842,
+      "confusion_matrix": [
+        [
+          68,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          42,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          57,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          56,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          13,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          25,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          14
+        ]
+      ]
+    },
+    "why": "Random Forest can capture word interactions, but trees are less efficient on sparse text features."
+  },
+  "limitations": [
+    "Sentiment labels come from star ratings, which are noisy (people rate 3 stars but write angry text).",
+    "Complaint categories are WEAK labels created from keywords, not human annotation. The ML model learns this keyword scheme, so its accuracy measures agreement with the keyword rules, not true human judgment.",
+    "Scores on synthetic data are optimistic because templated text is far easier than real reviews. Train on real reviews before quoting any accuracy to a client."
+  ]
+}
